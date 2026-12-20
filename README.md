@@ -40,9 +40,9 @@ I'm a principal product manager for API (developer) experience at [Cloudflare](h
 
 <!-- BLOG-POST-LIST:START -->
 * [AI made open source fun again](https://ben.balter.com/2026/11/15/ai-made-open-source-fun-again/)
-* [How I over-engineered Halloween with two hacked Furbies](https://ben.balter.com/2026/11/02/hacking-furbies-for-halloween/)
+* [Over-engineering Halloween with hacked Furbies](https://ben.balter.com/2026/11/02/hacking-furbies-for-halloween/)
 * [The rule of no surprises](https://ben.balter.com/2026/10/29/the-rule-of-no-surprises/)
-* [Your documentation quality is your AI quality now](https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/)
+* [Your docs quality is your AI quality now](https://ben.balter.com/2026/10/26/documentation-quality-is-ai-quality/)
 * [It&#39;s JIF: the Open and Async audiobook is out](https://ben.balter.com/2026/09/08/gif-or-jif-audiobook-both-ways/)
 
 <!-- BLOG-POST-LIST:END -->
